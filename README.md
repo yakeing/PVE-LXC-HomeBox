@@ -17,8 +17,10 @@ alpine-3.24-default_20261105_amd64
 
 # LXC 系统镜像目录
 PVE 存放 LXC 容器模板 (CT 模板) 的默认目录
-**Web 上传:**在 PVE 面板选 local 存储 -> CT Templates 上传文件自动
-**命令上传:**把文件上传此 `/var/lib/vz/template/cache` 目录
+
+**Web 上传:** 在 PVE 面板选 local 存储 -> CT Templates 上传文件自动
+
+**命令上传:** 把文件上传此 `/var/lib/vz/template/cache` 目录
 
 # 命令创建容器
 
