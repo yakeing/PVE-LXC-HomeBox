@@ -46,6 +46,7 @@ entrypoint: ./homebox-linux-amd64-musl serve --host 0.0.0.0 --port 80
 cmode: shell
 ```
 --host ::      (ipv6)
+
 --host 0.0.0.0 (ipv4)
 
 # 许可
