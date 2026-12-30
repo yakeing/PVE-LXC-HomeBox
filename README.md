@@ -39,7 +39,7 @@ pct create <CTID>
     --features keyctl=1,nesting=1
 ```
 # 修改配置
-nano /etc/pve/lxc/<CTID>.conf
+nano /etc/pve/lxc/< CTID >.conf
 
 ```shell
 entrypoint: ./homebox-linux-amd64-musl serve --host 0.0.0.0 --port 80
