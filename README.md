@@ -1,6 +1,8 @@
 # PVE-LXC-HomeBox
 家庭网络与 LLM 测速工具箱,支持局域网调试,链路压测和 LLM 流式接口性能测试
 
+版本: ![tag](https://badge.eu.org/github/tag/yakeing/PVE-LXC-HomeBox)
+
 ===== **仓库代码仅作为示范无生产能力请勿下载打包运行** =====
 
 基于上游 [XGHeaven/homebox](https://github.com/XGHeaven/homebox) 制作Tar包,适合**PVE**系统**LXC**创建虚拟机运行
