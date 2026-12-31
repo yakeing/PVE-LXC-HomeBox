@@ -1,12 +1,13 @@
 # PVE-LXC-HomeBox
 家庭网络与 LLM 测速工具箱,支持局域网调试,链路压测和 LLM 流式接口性能测试
 
-基于上游 [XGHeaven/homebox](https://github.com/XGHeaven/homebox) 制作Tar包
-
 ===== **仓库代码仅作为示范无生产能力请勿下载打包运行** =====
 
+基于上游 [XGHeaven/homebox](https://github.com/XGHeaven/homebox) 制作Tar包,适合**PVE**系统**LXC**创建虚拟机运行
+
+
 # 制作符合 OCI 规范的镜像布局
-`XGHeaven/homebox` 是纯粹的单文件二进制包,LXC需要`Linux rootfs`环境否则无法直接运行,需要 `Debian`/`Ubuntu`/`Alpine`/`Linux` 等 模板创建完整 LXC 环境容器,再把 HomeBox 二进制放进目录使用OCI规范制作 Tar 包才能正常运行
+`XGHeaven/homebox` 是纯粹的单文件二进制包,LXC需要`Linux rootfs`环境否则无法直接运行,需要 `Debian`/`Ubuntu`/`Alpine`/`Linux` 等 模板创建完整 LXC 环境容器,再把 HomeBox 二进制放进目录配置参数才能正常运行,本仓使用OCI规范制作 Tar 包直接上传并简单配置即可运行
 
 # 当前版本配置
 [homebox v0.2.0](https://github.com/XGHeaven/homebox/releases/tag/v0.2.0)
@@ -41,7 +42,15 @@ pct create <CTID>
 
 ```
 # 修改配置
-nano /etc/pve/lxc/< CTID >.conf
+
+在 PVE 面板选 -> 当前虚拟机 -> 选项
+
+-> 入口点：./homebox-linux-amd64-musl serve --host 0.0.0.0 --port 80
+
+-> 控制台模式：shell
+
+
+也可以直接修改配置文件: nano /etc/pve/lxc/< CTID >.conf
 
 ```shell
 entrypoint: ./homebox-linux-amd64-musl serve --host 0.0.0.0 --port 80
